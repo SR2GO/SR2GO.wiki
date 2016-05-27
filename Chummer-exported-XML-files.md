@@ -1,5 +1,5 @@
 #Export to SquadManager
-In Chummer 5 choose export and then export to Squad Manager to get a xml file with a structer like this. Your file should be longer. This is a minimalistic Version.
+In Chummer 5 choose export and then export to squad manager to get a xml file with a structer like this. Your file should be longer. This is a minimalistic version.
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
