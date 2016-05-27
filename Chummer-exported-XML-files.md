@@ -1,0 +1,53 @@
+#Export to SquadManager
+In Chummer 5 choose export and then export to Squad Manager to get a xml file with a structer like this. Your file should be longer. This is a minimalistic Version.
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<Shadowrun xmlns="http://www.stauer-online.de/sr/characters.xsd">
+  <Character>
+    <Name>Charactername</Name>
+    <Story>
+</Story>
+    <Metatype>Norm</Metatype>
+    <Money>1234</Money>
+    <TotalKarma>2</TotalKarma>
+    <RemainingKarma>2</RemainingKarma>
+    <Awakened>Magician</Awakened>
+    <Magic>6</Magic>
+    <Essence>6</Essence>
+    <Edge>3</Edge>
+    <Passes>1</Passes>
+    <CurrentPhysicalDamage>0</CurrentPhysicalDamage>
+    <CurrentStunDamage>0</CurrentStunDamage>
+    <Attributes>
+      <Attribute type="NameOfAttribute">
+        <naturalValue>3</naturalValue>
+        <augmentedValue>3</augmentedValue>
+        <naturalMaximum>6</naturalMaximum>
+      </Attribute>
+    </Attributes>
+    <Skills>
+      <Skill name="NameOfSkill">
+        <Rank>6</Rank>
+        <LinkedAttribute>Intuition</LinkedAttribute>
+      </Skill>
+    </Skills>
+    <Qualities>
+      <Quality name="NameOfPositivQuality" type="positive" costs="0" />
+      <Quality name="NameOfNegativQuality" type="negative" costs="8" />
+    </Qualities>
+    <Contacts>
+      <Contact name="NameOfContact" connection="3" loyalty="4">
+        <Type>Connection</Type>
+        <Description></Description>
+      </Contact>
+    </Contacts>
+    <Armors>
+      <Armor Name="ItemName" active="true">
+        <Ballistic></Ballistic>
+        <Impact></Impact>
+      </Armor>
+    </Armors>
+  </Character>
+</Shadowrun>
+```
