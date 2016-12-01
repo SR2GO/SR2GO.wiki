@@ -37,7 +37,7 @@ nickname
 
 Example:
 -----------
-
+```
 {
 	"id":3,
 	"firstname":"Peter",
@@ -59,5 +59,5 @@ Example:
 		"relationship":["vergeben"],
 		"special":["hinterfotzig"]
 	}
-	
 }
+```
