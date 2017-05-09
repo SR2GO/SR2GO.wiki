@@ -3,56 +3,56 @@ In Chummer 5 choose export and then export to squad manager to get a xml file wi
 
 ```json
 {
-    "Name": "John Doe",
-    "Story": "",
-    "Metatype": "Dwarf",
-    "Money": 999.99,
-    "Karma": {
-        "Total": 2,
-        "Remaining": 2
-    },
-    "Awakened": "Adept",
-    "Magic": 6,
-    "Essence": 6,
-    "Edge": 3,
-    "Damage": {
-        "Physical": 0,
-        "Stun": 0
-    },
-    "Attributes": {
-        "Name": {
-            "Natural": 3,
-            "Augmented": 3,
-            "Natural Maximum": 6
-        }
-    },
-    "Skills": {
-        "Name": {
-            "Rank": 6,
-            "Linked Attribute": "Intuition"
-        }
-    },
-    "Qualities": {
-        "Name": {
-            "Type": "positive",
-            "Cost": 8
-        }
-    },
-    "Contacts": {
-        "Name": {
-            "Connection": 3,
-            "Loyality": 4,
-            "Type": "Hacker",
-            "Description": ""
-        }
-    },
-    "Armors": {
-        "Name": {
-            "Active": True,
-            "Armor": 12,
-            "Capacity": 12
-        }
-    },
+	"Name": "John Doe",
+	"Story": "",
+	"Metatype": "Dwarf",
+	"Money": 999.99,
+	"Karma": {
+		"Total": 2,
+		"Remaining": 2
+	},
+	"Awakened": "Adept",
+	"Magic": 6,
+	"Essence": 6,
+	"Edge": 3,
+	"Damage": {
+		"Physical": 0,
+		"Stun": 0
+	},
+	"Attributes": {
+		"Name": {
+			"Natural": 3,
+			"Augmented": 3,
+			"Natural Maximum": 6
+		}
+	},
+	"Skills": {
+		"Name": {
+			"Rank": 6,
+			"Linked Attribute": "Intuition"
+		}
+	},
+	"Qualities": {
+		"Name": {
+			"Type": "positive",
+			"Cost": 8
+		}
+	},
+	"Contacts": {
+		"Name": {
+			"Connection": 3,
+			"Loyality": 4,
+			"Type": "Hacker",
+			"Description": ""
+		}
+	},
+	"Armors": {
+		"Name": {
+			"Active": "True",
+			"Armor": 12,
+			"Capacity": 12
+		}
+	}
 }
 ```
 
